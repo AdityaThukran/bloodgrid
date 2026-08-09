@@ -1,14 +1,15 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "bloodgrid-local",
+  "name": "bloodgrid",
   "main": "worker/index.ts",
+  "workers_dev": true,
   "compatibility_date": "2026-08-08",
   "compatibility_flags": ["nodejs_compat"],
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "site-creator-d1",
-      "database_id": "00000000-0000-4000-8000-000000000000",
+      "database_name": "bloodgrid-db",
+      "database_id": "48a4bc87-514f-4e15-827e-4fcca7e50ee5",
       "migrations_dir": "drizzle"
     }
   ]

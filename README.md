@@ -25,6 +25,10 @@ BloodGrid is a presentation-quality simulation and decision-support prototype fo
 - **CPU-only ML baseline.** A local ridge demand forecast is trained and checked from deterministic synthetic data. It is clearly labelled as workflow proof, not clinical evidence.
 - **Offline-ready presentation.** Inter typography, dark/light themes, responsive rail behaviour, a contextual facility dossier, and no cloud runtime requirement.
 
+## Live Demo
+
+🌐 **Live Website**: [https://bloodgrid.thukranaditya.workers.dev](https://bloodgrid.thukranaditya.workers.dev)
+
 ## Quick start
 
 Requirements: **Node.js 22.13+** and Python 3 for the optional model/engine checks.
