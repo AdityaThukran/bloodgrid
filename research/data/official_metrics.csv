@@ -1,0 +1,16 @@
+metric_id,period,value,unit,scope,source_note
+clinical_demand,2016-17 estimate,14610116,whole-blood-equivalent units,India,Extrapolated from 251 facilities and 51562 beds
+population_need,2016-17 estimate,26200000,whole-blood-equivalent units,India,Disease-prevalence population need with wide uncertainty
+collection,2022,8028781,donations,India,Reported by 2556 centres to eRaktKosh monthly report
+collection,2023,12695363,donations,India,Reported by 3061 centres to eRaktKosh monthly report
+collection,Jan-Jun 2024,6780652,donations,India,Reported by 3159 centres to eRaktKosh monthly report
+collection,FY2024-25,14601147,donations,India,Government parliamentary reply
+collection,Apr 2025-Jan 2026,13233260,donations,India,Partial financial year through January 2026
+issue,2022,13914623,component units,India,Reported by 2313 centres; not comparable one-for-one with donations
+issue,2023,20776128,component units,India,Reported by 2703 centres; not comparable one-for-one with donations
+issue,Jan-Jun 2024,10206082,component units,India,Reported by 2790 centres; not comparable one-for-one with donations
+registered_centres,Jul 2024,4205,centres,India,1265 government; 1252 charitable; 103 Red Cross; 1585 private
+registered_centres,Sep 2024,4239,centres,India,1578 government; 1269 NGO-charitable; 1392 private in DGHS newsletter
+government_centres,Mar 2026,1290,centres,India,Government-run centres only
+voluntary_share,FY2024-25,70,percent,India,Government says around 70 percent
+districts_without_centre,Apr 2026,10,percent,India,Government says approximately 10 percent of districts

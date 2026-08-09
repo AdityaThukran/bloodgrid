@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "status": "ready",
+  "generatedAt": "2026-08-08T00:00:00+05:30",
+  "datasets": {
+    "headline_volume": [
+      {
+        "collection_m": 14.601,
+        "clinical_demand_m": 14.61,
+        "difference_m": -0.009
+      }
+    ],
+    "headline_voluntary": [
+      {
+        "voluntary_pct": 0.7,
+        "remainder_pct": 0.3
+      }
+    ],
+    "headline_ownership": [
+      {
+        "non_govt_pct": 0.6990000000000001,
+        "govt_pct": 0.301
+      }
+    ],
+    "headline_districts": [
+      {
+        "without_centre_pct": 0.1,
+        "target_year": 2026
+      }
+    ],
+    "volume_benchmarks": [
+      {
+        "benchmark": "FY2024–25 collection",
+        "million_units": 14.601,
+        "measure_type": "Observed collection",
+        "data_basis": "eRaktKosh / parliamentary reply"
+      },
+      {
+        "benchmark": "Expressed clinical demand",
+        "million_units": 14.61,
+        "measure_type": "Estimated demand",
+        "data_basis": "2016–17 study; 251 facilities and bed extrapolation"
+      },
+      {
+        "benchmark": "Population need",
+        "million_units": 26.2,
+        "measure_type": "Estimated need",
+        "data_basis": "Disease-prevalence model; 95% CI 17.9–38.0M"
+      }
+    ],
+    "ownership_2024": [
+      {
+        "owner_type": "Government",
+        "centres": 1265,
+        "share_pct": 0.301
+      },
+      {
+        "owner_type": "Charitable",
+        "centres": 1252,
+        "share_pct": 0.298
+      },
+      {
+        "owner_type": "Red Cross",
+        "centres": 103,
+        "share_pct": 0.024
+      },
+      {
+        "owner_type": "Private",
+        "centres": 1585,
+        "share_pct": 0.377
+      }
+    ],
+    "reporting_coverage_long": [
+      {
+        "period": "2022",
+        "series": "Collection reports",
+        "reporting_centres": 2556,
+        "reporting_pct": 0.608
+      },
+      {
+        "period": "2022",
+        "series": "Issue reports",
+        "reporting_centres": 2313,
+        "reporting_pct": 0.55
+      },
+      {
+        "period": "2023",
+        "series": "Collection reports",
+        "reporting_centres": 3061,
+        "reporting_pct": 0.728
+      },
+      {
+        "period": "2023",
+        "series": "Issue reports",
+        "reporting_centres": 2703,
+        "reporting_pct": 0.643
+      },
+      {
+        "period": "Jan–Jun 2024",
+        "series": "Collection reports",
+        "reporting_centres": 3159,
+        "reporting_pct": 0.7509999999999999
+      },
+      {
+        "period": "Jan–Jun 2024",
+        "series": "Issue reports",
+        "reporting_centres": 2790,
+        "reporting_pct": 0.6629999999999999
+      }
+    ],
+    "access_evidence": [
+      {
+        "travel_threshold": "Within 30 minutes",
+        "population_pct": 0.2572,
+        "geography": "8 EAG states",
+        "data_window": "18 Jan–9 Feb 2022"
+      },
+      {
+        "travel_threshold": "Within 60 minutes",
+        "population_pct": 0.6145,
+        "geography": "8 EAG states",
+        "data_window": "18 Jan–9 Feb 2022"
+      },
+      {
+        "travel_threshold": "Within 90 minutes",
+        "population_pct": 0.9246,
+        "geography": "8 EAG states",
+        "data_window": "18 Jan–9 Feb 2022"
+      }
+    ],
+    "funding_summary": [
+      {
+        "financial_year": "FY2022–23",
+        "approval_crore": 938.261,
+        "change_pct": null
+      },
+      {
+        "financial_year": "FY2023–24",
+        "approval_crore": 1293.234,
+        "change_pct": 0.37799999999999995
+      },
+      {
+        "financial_year": "FY2024–25",
+        "approval_crore": 1068.556,
+        "change_pct": -0.174
+      }
+    ],
+    "diagnosis": [
+      {
+        "priority_rank": 1,
+        "domain": "Coordination / access",
+        "verdict": "Primary operational bottleneck",
+        "evidence": "~10% of districts without a centre in Apr 2026; incomplete onboarding; travel-time inequity; component and reporting variability",
+        "confidence": "High"
+      },
+      {
+        "priority_rank": 2,
+        "domain": "Data governance / measurement",
+        "verdict": "Primary control-system bottleneck",
+        "evidence": "Different collection and issue denominators; no central unmet-request, delay, mortality, ownership-flow or complete national discard series",
+        "confidence": "High"
+      },
+      {
+        "priority_rank": 3,
+        "domain": "Finance / capacity",
+        "verdict": "Material enabling constraint",
+        "evidence": "1,131 supported centres; 75% central support for kits and bags at supported centres; volatile and bundled state approvals; no full cost-recovery ledger",
+        "confidence": "Medium-high"
+      },
+      {
+        "priority_rank": 4,
+        "domain": "National donor volume",
+        "verdict": "Not clearly the binding aggregate constraint",
+        "evidence": "FY2024–25 collection approximately equals the legacy expressed clinical-demand estimate; voluntary share only around 70%",
+        "confidence": "Medium"
+      }
+    ],
+    "ownership_historical": [
+      {
+        "owner_type": "Public",
+        "centre_share_pct": 0.381,
+        "collection_m": 5.1,
+        "collection_share_pct": 0.434
+      },
+      {
+        "owner_type": "Not-for-profit",
+        "centre_share_pct": 0.38,
+        "collection_m": 4.54,
+        "collection_share_pct": 0.39
+      },
+      {
+        "owner_type": "Private",
+        "centre_share_pct": 0.239,
+        "collection_m": 2.05,
+        "collection_share_pct": 0.17600000000000002
+      }
+    ],
+    "data_gaps": [
+      {
+        "question": "Current collection and issue share by government, NGO/charitable, Red Cross and private centres",
+        "public_national_answer": "Not published by ownership for current years",
+        "status": "Missing",
+        "why_it_matters": "Centre counts cannot be used as blood contribution"
+      },
+      {
+        "question": "Funding share from government, hospitals, NGOs, CSR, processing charges and patients",
+        "public_national_answer": "No consolidated national flow located",
+        "status": "Missing",
+        "why_it_matters": "Financial sustainability cannot be sized"
+      },
+      {
+        "question": "Clinically valid requests unfilled or delivered late",
+        "public_national_answer": "Not maintained centrally",
+        "status": "Missing",
+        "why_it_matters": "National collection can coexist with bedside shortage"
+      },
+      {
+        "question": "National expiry and discard by component",
+        "public_national_answer": "Schema captures it; complete public series not found",
+        "status": "Partial",
+        "why_it_matters": "Redistribution and wastage value cannot be sized"
+      },
+      {
+        "question": "Centre-level completeness and latency of eRaktKosh reporting",
+        "public_national_answer": "Some reporting-centre counts; no public completeness SLA",
+        "status": "Partial",
+        "why_it_matters": "Dashboard stock is not guaranteed real-time truth"
+      },
+      {
+        "question": "Deaths from delayed or unavailable blood",
+        "public_national_answer": "Not maintained centrally",
+        "status": "Missing",
+        "why_it_matters": "Ultimate outcome is invisible"
+      }
+    ],
+    "funding_top_states": [
+      {
+        "state_ut": "Uttar Pradesh",
+        "approval_crore": 350.516,
+        "share_pct": 0.32799999999999996
+      },
+      {
+        "state_ut": "Maharashtra",
+        "approval_crore": 131.033,
+        "share_pct": 0.12300000000000001
+      },
+      {
+        "state_ut": "Punjab",
+        "approval_crore": 70.245,
+        "share_pct": 0.066
+      },
+      {
+        "state_ut": "Tamil Nadu",
+        "approval_crore": 67.794,
+        "share_pct": 0.063
+      },
+      {
+        "state_ut": "Madhya Pradesh",
+        "approval_crore": 62.687,
+        "share_pct": 0.059000000000000004
+      },
+      {
+        "state_ut": "Rajasthan",
+        "approval_crore": 51.578,
+        "share_pct": 0.048
+      },
+      {
+        "state_ut": "Odisha",
+        "approval_crore": 51.313,
+        "share_pct": 0.048
+      },
+      {
+        "state_ut": "Chhattisgarh",
+        "approval_crore": 50.059,
+        "share_pct": 0.047
+      },
+      {
+        "state_ut": "Kerala",
+        "approval_crore": 41.921,
+        "share_pct": 0.039
+      },
+      {
+        "state_ut": "Andhra Pradesh",
+        "approval_crore": 30.602,
+        "share_pct": 0.028999999999999998
+      }
+    ]
+  }
+}

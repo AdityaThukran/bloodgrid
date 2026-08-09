@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "surface": "report",
+  "title": "India’s Blood & Plasma Supply Chain MRI",
+  "description": "A source-audited diagnosis of national blood volume, local access, ownership, digital coordination, funding, and the evidence behind the claimed bottleneck.",
+  "generatedAt": "2026-08-08T00:00:00+05:30",
+  "cards": [
+    {
+      "id": "volume_card",
+      "dataset": "headline_volume",
+      "sourceId": "artifact_analysis_sql",
+      "description": "FY2024–25 collection compared with the legacy clinical-demand estimate.",
+      "metrics": [
+        {"label": "FY2024–25 collection (M)", "field": "collection_m", "format": "number"},
+        {"label": "Clinical demand estimate (M)", "field": "clinical_demand_m", "format": "number"},
+        {"label": "Difference (M)", "field": "difference_m", "format": "number", "signed": true}
+      ]
+    },
+    {
+      "id": "voluntary_card",
+      "dataset": "headline_voluntary",
+      "sourceId": "artifact_analysis_sql",
+      "description": "Government-reported approximate share of voluntary donations.",
+      "metrics": [
+        {"label": "Voluntary donation", "field": "voluntary_pct", "format": "percent"},
+        {"label": "Non-voluntary / replacement remainder", "field": "remainder_pct", "format": "percent"}
+      ]
+    },
+    {
+      "id": "ownership_card",
+      "dataset": "headline_ownership",
+      "sourceId": "artifact_analysis_sql",
+      "description": "Share of registered centres, not share of blood collected.",
+      "metrics": [
+        {"label": "Non-government centres", "field": "non_govt_pct", "format": "percent"},
+        {"label": "Government centres", "field": "govt_pct", "format": "percent"}
+      ]
+    },
+    {
+      "id": "district_card",
+      "dataset": "headline_districts",
+      "sourceId": "artifact_analysis_sql",
+      "description": "Latest official approximation of districts without a blood centre.",
+      "metrics": [
+        {"label": "Districts without a centre", "field": "without_centre_pct", "format": "percent"},
+        {"label": "National target date", "field": "target_year", "format": "number"}
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "id": "volume_benchmarks_chart",
+      "title": "National blood volume benchmarks and FY2024–25 collection",
+      "subtitle": "Collection clears the old expressed clinical-demand estimate, but not the broader population-need estimate.",
+      "type": "horizontalBar",
+      "dataset": "volume_benchmarks",
+      "sourceId": "artifact_analysis_sql",
+      "encodings": {
+        "x": {"field": "benchmark", "type": "nominal", "label": "Measure"},
+        "y": {"field": "million_units", "type": "quantitative", "label": "Million whole-blood-equivalent units", "format": "number"},
+        "color": {"field": "measure_type", "type": "nominal", "label": "Type"},
+        "tooltip": [
+          {"field": "benchmark", "type": "text", "label": "Measure"},
+          {"field": "million_units", "type": "quantitative", "label": "Million units", "format": "number"},
+          {"field": "data_basis", "type": "text", "label": "Basis"}
+        ]
+      },
+      "yAxisTitle": "Million units",
+      "maxRows": 10
+    },
+    {
+      "id": "ownership_chart",
+      "title": "Registered blood centres by ownership, July 2024",
+      "subtitle": "Nearly 70% of centres are outside government ownership; this is not a collection-share estimate.",
+      "type": "horizontalBar",
+      "dataset": "ownership_2024",
+      "sourceId": "artifact_analysis_sql",
+      "encodings": {
+        "x": {"field": "owner_type", "type": "nominal", "label": "Owner"},
+        "y": {"field": "centres", "type": "quantitative", "label": "Registered centres", "format": "number"},
+        "color": {"field": "owner_type", "type": "nominal", "label": "Owner"},
+        "tooltip": [
+          {"field": "centres", "type": "quantitative", "label": "Centres", "format": "number"},
+          {"field": "share_pct", "type": "quantitative", "label": "Share", "format": "percent"}
+        ]
+      },
+      "maxRows": 10
+    },
+    {
+      "id": "reporting_coverage_chart",
+      "title": "Blood-centre reporting coverage in eRaktKosh monthly aggregates",
+      "subtitle": "The number of reporting centres improved, but collection and issue series still had different and incomplete denominators.",
+      "type": "bar",
+      "dataset": "reporting_coverage_long",
+      "sourceId": "artifact_analysis_sql",
+      "encodings": {
+        "x": {"field": "period", "type": "ordinal", "label": "Period"},
+        "y": {"field": "reporting_pct", "type": "quantitative", "label": "Reporting centres as % of July 2024 registered-centre reference", "format": "percent"},
+        "color": {"field": "series", "type": "nominal", "label": "Report type"},
+        "tooltip": [
+          {"field": "series", "type": "text", "label": "Report type"},
+          {"field": "reporting_centres", "type": "quantitative", "label": "Reporting centres", "format": "number"},
+          {"field": "reporting_pct", "type": "quantitative", "label": "Reference coverage", "format": "percent"}
+        ]
+      },
+      "yAxisTitle": "% of 4,205-centre reference",
+      "maxRows": 20
+    },
+    {
+      "id": "access_chart",
+      "title": "Population within travel-time thresholds of a blood bank in eight EAG states",
+      "subtitle": "Only 25.72% were within 30 minutes, despite 92.46% being within 90 minutes.",
+      "type": "bar",
+      "dataset": "access_evidence",
+      "sourceId": "artifact_analysis_sql",
+      "encodings": {
+        "x": {"field": "travel_threshold", "type": "ordinal", "label": "Travel threshold"},
+        "y": {"field": "population_pct", "type": "quantitative", "label": "Population share", "format": "percent"},
+        "tooltip": [
+          {"field": "population_pct", "type": "quantitative", "label": "Population share", "format": "percent"},
+          {"field": "geography", "type": "text", "label": "Geography"},
+          {"field": "data_window", "type": "text", "label": "Data window"}
+        ]
+      },
+      "yAxisTitle": "Population share (%)",
+      "maxRows": 10
+    },
+    {
+      "id": "funding_chart",
+      "title": "NHM SPIP approvals for Blood Services & Disorders including Thalassemia",
+      "subtitle": "Approvals rose in FY2023–24 and fell 17.4% in FY2024–25; they are neither pure blood-supply-chain funding nor utilization.",
+      "type": "bar",
+      "dataset": "funding_summary",
+      "sourceId": "artifact_analysis_sql",
+      "encodings": {
+        "x": {"field": "financial_year", "type": "ordinal", "label": "Financial year"},
+        "y": {"field": "approval_crore", "type": "quantitative", "label": "Approved amount (₹ crore)", "format": "currency"},
+        "tooltip": [
+          {"field": "approval_crore", "type": "quantitative", "label": "Approved amount", "format": "currency"},
+          {"field": "change_pct", "type": "quantitative", "label": "Year-over-year change", "format": "percent"}
+        ]
+      },
+      "yAxisTitle": "₹ crore",
+      "maxRows": 10
+    }
+  ],
+  "tables": [
+    {
+      "id": "diagnosis_table",
+      "title": "Bottleneck diagnosis",
+      "subtitle": "Evidence strength is reported instead of an invented causal percentage.",
+      "dataset": "diagnosis",
+      "sourceId": "artifact_analysis_sql",
+      "defaultSort": {"field": "priority_rank", "direction": "asc"},
+      "columns": [
+        {"field": "priority_rank", "label": "Rank", "type": "number", "align": "right"},
+        {"field": "domain", "label": "Domain", "type": "text"},
+        {"field": "verdict", "label": "Verdict", "type": "text"},
+        {"field": "evidence", "label": "Observed evidence", "type": "text"},
+        {"field": "confidence", "label": "Confidence", "type": "text"}
+      ]
+    },
+    {
+      "id": "ownership_history_table",
+      "title": "Why centre ownership is not blood contribution",
+      "subtitle": "The only national collection-by-owner split located is from 2015 operations, not the current system.",
+      "dataset": "ownership_historical",
+      "sourceId": "artifact_analysis_sql",
+      "defaultSort": {"field": "collection_share_pct", "direction": "desc"},
+      "columns": [
+        {"field": "owner_type", "label": "Owner type", "type": "text"},
+        {"field": "centre_share_pct", "label": "Centre share (2015 survey)", "type": "percent", "align": "right"},
+        {"field": "collection_m", "label": "Collected (M units)", "type": "number", "align": "right"},
+        {"field": "collection_share_pct", "label": "Collection share", "type": "percent", "align": "right"}
+      ]
+    },
+    {
+      "id": "data_gaps_table",
+      "title": "The missing national control panel",
+      "subtitle": "These gaps prevent a valid financial-versus-coordination attribution.",
+      "dataset": "data_gaps",
+      "sourceId": "artifact_analysis_sql",
+      "defaultSort": {"field": "status", "direction": "asc"},
+      "columns": [
+        {"field": "question", "label": "Question", "type": "text"},
+        {"field": "public_national_answer", "label": "Public national answer", "type": "text"},
+        {"field": "status", "label": "Status", "type": "text"},
+        {"field": "why_it_matters", "label": "Why it matters", "type": "text"}
+      ]
+    },
+    {
+      "id": "funding_states_table",
+      "title": "Largest FY2024–25 NHM SPIP approvals",
+      "subtitle": "Top five states account for 63.9% of the national approval total.",
+      "dataset": "funding_top_states",
+      "sourceId": "artifact_analysis_sql",
+      "defaultSort": {"field": "approval_crore", "direction": "desc"},
+      "columns": [
+        {"field": "state_ut", "label": "State / UT", "type": "text"},
+        {"field": "approval_crore", "label": "Approval (₹ crore)", "type": "currency", "align": "right"},
+        {"field": "share_pct", "label": "National share", "type": "percent", "align": "right"}
+      ]
+    }
+  ],
+  "sources": [
+    {"id": "artifact_analysis_sql", "label": "Reproducible artifact calculations", "path": "research/artifact/source.sql"},
+    {"id": "parliament_collection_2025", "label": "Rajya Sabha reply 2995, 19 Aug 2025", "href": "https://sansad.in/getFile/annex/268/AU2995_zdPv2V.pdf?source=pqars"},
+    {"id": "parliament_availability_2024", "label": "Lok Sabha reply 816, 26 Jul 2024", "href": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU816_RQB8VY.pdf?source=pqals"},
+    {"id": "parliament_status_2026", "label": "Lok Sabha reply 5537, 27 Mar 2026", "href": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU5537_85joWj.pdf?source=pqals"},
+    {"id": "national_review_2026", "label": "MoHFW national BTS review, 22 Apr 2026", "href": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=288132"},
+    {"id": "blood_for_life_2024", "label": "DGHS Blood for Life, Oct–Dec 2024", "href": "https://dghs.mohfw.gov.in/uploads/assets/OLBMROryLMaqu6dq7RsM1guCjrowXbXyXtvwgdAy.pdf"},
+    {"id": "clinical_demand_study", "label": "Clinical demand and supply study", "href": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951"},
+    {"id": "population_need_study", "label": "Population need estimation", "href": "https://onlinelibrary.wiley.com/doi/10.1111/trf.16369"},
+    {"id": "national_bank_assessment", "label": "National blood-bank performance assessment", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8523628/"},
+    {"id": "blood_deserts", "label": "BMJ Global Health blood-deserts study", "href": "https://gh.bmj.com/content/9/10/e015637"},
+    {"id": "pan_india_access", "label": "Pan-India travel-time preprint", "href": "https://www.medrxiv.org/content/10.1101/2025.05.18.25327878v2.full"},
+    {"id": "telangana_discard", "label": "Telangana component utilization and discard study", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822613/"},
+    {"id": "eraktkosh_about", "label": "eRaktKosh system description", "href": "https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/about.cnt"},
+    {"id": "eraktkosh_monthly", "label": "eRaktKosh monthly reporting schema", "href": "https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/portalMonthlyCollection.cnt"},
+    {"id": "nhm_spip_2025", "label": "Rajya Sabha SPIP approvals annexure, 29 Jul 2025", "href": "https://sansad.in/getFile/annex/268/AU1072_vGZx64.pdf?source=pqars"},
+    {"id": "standards_2022", "label": "National Standards for Blood Centres", "href": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2023-03/1491_0.pdf"},
+    {"id": "cdsco_dcc", "label": "CDSCO 62nd Drugs Consultative Committee minutes", "href": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/62dccmeeting.pdf"}
+  ],
+  "blocks": [
+    {"id": "title", "type": "markdown", "body": "# India’s Blood & Plasma Supply Chain MRI\n\n**Snapshot:** 8 August 2026 · **Scope:** India · **Question:** Is the binding constraint money, coordination, or fragmentation?"},
+    {"id": "executive_summary", "type": "markdown", "body": "## Executive Summary\n\n**The evidence does not support a measured ‘70% coordination / 30% finance’ split.** No national dataset attributes unmet transfusion need to those causes, and the necessary outcome data—unfilled requests, delivery delay, national discard, centre-level cost and payer flows—are not publicly complete.\n\nThe strongest defensible diagnosis is: **coordination, geographic access, component conversion and data governance are the primary system bottleneck; finance is a material enabling constraint that makes those failures persistent.** India can be nationally ‘sufficient’ on annual donations and locally short at the same time.\n\nFY2024–25 collection was 14.601M donations, essentially equal to the legacy 14.610M expressed clinical-demand estimate. But the broader population-need estimate is 26.2M, the demand model reflects 2016–17 health-system capacity, and the April 2026 national review still found about 10% of districts without a blood centre, incomplete digital onboarding, component-separation gaps and variable real-time reporting."},
+    {"id": "metric_strip", "type": "metric-strip", "cardIds": ["volume_card", "voluntary_card", "ownership_card", "district_card"]},
+    {"id": "diagnosis_intro", "type": "markdown", "body": "## The diagnosis\n\nUse this as the hackathon answer: **India’s visible gap is no longer simply ‘not enough litres collected’. It is an availability-at-the-right-place, right-component, right-time problem running on incomplete operational and financial telemetry.** A financing model should therefore purchase readiness and service levels across a regional network—not pay donors or reward raw camp volume."},
+    {"id": "diagnosis_table_block", "type": "table", "tableId": "diagnosis_table"},
+    {"id": "demand_definitions", "type": "markdown", "body": "## Three different questions are being called ‘demand’\n\n1. **Collection:** 14.601M donations in FY2024–25.\n2. **Expressed clinical demand:** 14.610M whole-blood-equivalent units, extrapolated from 251 facilities and the bed stock used in a 2016–17 national exercise. It measures demand reaching the health system under observed capacity and practice.\n3. **Population need:** 26.2M whole-blood-equivalent units (95% CI 17.9–38.0M), estimated from diseases and conditions requiring transfusion. It includes need that may never appear as a hospital request.\n\nTherefore, ‘collection equals demand’ is arithmetically true only for one legacy benchmark. It is not proof of universal, timely or equitable access."},
+    {"id": "volume_chart_block", "type": "chart", "chartId": "volume_benchmarks_chart"},
+    {"id": "flow_mri", "type": "markdown", "body": "## Flow MRI: where value leaks\n\n**Donor pool → camp / in-house collection → testing → component separation → storage → inter-bank or storage-unit transfer → hospital issue → transfusion.**\n\nLeakage can occur at every handoff: replacement dependence and uneven camp timing; underused testing or separation capacity; mismatch between short-lived platelets and unpredictable demand; incomplete inventory updates; fragmented ownership and licensing; slow transfer authority; rural travel time; and hospital ordering practices. One whole-blood donation can produce several component units, so the 20.776M components issued in 2023 cannot be compared one-for-one with 12.695M donations collected that year."},
+    {"id": "ownership_section", "type": "markdown", "body": "## Who owns the network—and who actually supplies the blood?\n\nThe July 2024 parliamentary count was 4,205 registered centres: government 1,265 (30.1%), charitable 1,252 (29.8%), Red Cross 103 (2.4%), and private 1,585 (37.7%). Thus 69.9% were non-government owned. **That is a facility share, not a blood share.**\n\nThe latest national collection-by-owner split located is historical: in 2015 operations, public centres collected 43.4% of units, not-for-profit centres 39.0%, and private centres 17.6%. Applying those old productivity ratios to today would be misleading. No current public national extract answers how much blood, component issuance, discard or funding flows through each ownership class."},
+    {"id": "ownership_chart_block", "type": "chart", "chartId": "ownership_chart"},
+    {"id": "ownership_history_block", "type": "table", "tableId": "ownership_history_table"},
+    {"id": "eraktkosh_section", "type": "markdown", "body": "## eRaktKosh: what it really does\n\n**It is a centralized blood-centre management and reporting system, not a national command centre that guarantees availability.** Its intended modules cover donor identity and eligibility, grouping and TTI screening, component preparation, inventory, inter-bank movement, discards, rare donors and alerts. Its monthly form is impressively broad: voluntary versus replacement collection, blood group, component issues, opening and closing stock, transfers, supply to patients and storage units, expiry, reactive and other discards, surplus plasma, donor deferrals, TTI linkage, kits and consumables.\n\nThe weakness is adoption and observability. In 2023, collection totals came from 3,061 centres while issue totals came from 2,703, against a later 4,205-centre reference. In April 2026 the Ministry still called for 100% onboarding and real-time updates because a significant number of centres were not integrated. eRaktKosh records transactions that are entered; it does not by itself measure unmet requests, bedside delay, actual transfusion, mortality, full cost, payer, or whether the displayed stock is operationally reachable."},
+    {"id": "reporting_chart_block", "type": "chart", "chartId": "reporting_coverage_chart"},
+    {"id": "access_section", "type": "markdown", "body": "## Access is the clearest structural failure\n\nA 2022 four-week eRaktKosh geospatial study across eight Empowered Action Group states found only 25.72% of the population within 30 minutes of a blood bank and 61.45% within 60 minutes. A later pan-India preprint estimated 93.86% within 60 minutes by motorized transport, but used 5,685 broader ‘blood banking facilities’—a definition that should not be compared directly with the 4,205 registered-centre count.\n\nThe April 2026 official review resolves the debate more directly: approximately 10% of districts still lacked a blood centre, and the Ministry identified variability in licensing, voluntary donation, TTI referral, component separation and real-time digital reporting. This is system fragmentation documented by the system owner."},
+    {"id": "access_chart_block", "type": "chart", "chartId": "access_chart"},
+    {"id": "finance_section", "type": "markdown", "body": "## Finance MRI\n\nFinance is real, but the public numbers do not permit a national funding-share or deficit calculation. Government support includes manpower, bags and testing kits, donation camps, IEC, mobile collection and refrigerated transport for 1,131 public and charitable centres. DGHS reports financing 75% of diagnostic-kit and blood-bag requirements for supported centres, with states/NHM handling the remaining 25%.\n\nNHM SPIP approvals labelled **‘Blood Services & Disorders including Thalassemia’** totalled ₹938.3 crore in FY2022–23, ₹1,293.2 crore in FY2023–24 and ₹1,068.6 crore in FY2024–25. These are approvals, not releases or utilization, and they combine supply-chain services with disease management. Uttar Pradesh alone represented 32.8% of FY2024–25 approvals; the top five states represented 63.9%.\n\nNational standards require full-cost budgeting and allow regulated processing charges, while CDSCO states that blood is not for sale and only processing cost may be charged. The missing ledger is centre-level cost-to-serve, processing-charge revenue, hospital subsidy, NHM/SACS grant, state funding, CSR/donation, arrears and capex by ownership."},
+    {"id": "funding_chart_block", "type": "chart", "chartId": "funding_chart"},
+    {"id": "funding_table_block", "type": "table", "tableId": "funding_states_table"},
+    {"id": "discard_section", "type": "markdown", "body": "## Wastage and component mismatch\n\nA national discard rate was not found in a complete public series, even though eRaktKosh’s monthly schema captures expiry, reactive and other discards. That absence is itself a coordination and governance finding.\n\nThe best recent multi-centre evidence located is not nationally representative: 50 selected Telangana centres reported 51,063 components issued during 2022–24, with 12.3% discarded; discard was 7.9% for packed red cells, 16.9% for fresh frozen plasma and 17.0% for platelets, with expiry the leading cause. This is directional evidence for inventory mismatch and redistribution value—not a figure to extrapolate to India."},
+    {"id": "seventy_thirty", "type": "markdown", "body": "## Can we call it 70% coordination and 30% finance?\n\n**No—not as a measured causal allocation.** The public evidence has no common denominator linking shortage events to cause, and coordination and finance are not independent: underfunded staffing, transport, testing, storage and IT create coordination failures; poor pooling and information create financial waste.\n\nA defensible presentation is qualitative: **primary bottleneck = coordination/access/data governance; binding amplifier = finance/capacity; unresolved measurement gap = outcome and cost accounting.** If judges force a number, label 70/30 as a *strategic resource-allocation hypothesis to test*, never as what ‘the data proves’."},
+    {"id": "data_gaps_block", "type": "table", "tableId": "data_gaps_table"},
+    {"id": "strategic_implication", "type": "markdown", "body": "## What a viable model should finance\n\nThe evidence points toward a **regional availability utility**: a pooled, non-profit or public-benefit network that contracts existing government, charitable and private centres for service levels while blood remains non-commercial.\n\n### Pay for readiness, not blood\n\n- Base availability payment for licensed 24/7 capacity, trained staff, testing, cold chain and minimum stock by component and geography.\n- Variable regulated processing reimbursement for actual component preparation and issue.\n- Outcome bonus for ≥98% complete real-time reporting, emergency fulfilment time, expiry reduction, voluntary repeat donors, redistribution and district coverage.\n- Shared logistics and inventory command layer funded by NHM/state base grants, hospital membership or payer contracts, regulated processing charges and CSR outcome pools.\n\nThis is not another donor app. It is a financing wrapper around eRaktKosh-compatible operational data that makes coordination an investable service."},
+    {"id": "measurement_plan", "type": "markdown", "body": "## Minimum measurement plan for a pilot\n\nTrack the full request-to-transfusion chain by centre, component and hour: valid requests; fulfilled in full; fulfilment time; stock-out minutes; transfers attempted and completed; units prepared, issued, transfused, returned and discarded; expiry days lost; cold-chain excursions; voluntary-repeat rate; donor deferral; cost per usable component; processing-charge recovery; grants; payer delay; and clinical exception reason.\n\nThe north-star metric should be **percentage of clinically valid component requests fulfilled within the target time at regulated patient cost**, not raw donations collected."},
+    {"id": "limitations", "type": "markdown", "body": "## Evidence notes and limitations\n\nThis report prioritizes MoHFW, DGHS, Parliament, CDSCO/NBTC, WHO and peer-reviewed or clearly labelled preprint evidence. Dates and definitions are preserved rather than harmonized. Centre totals conflict across official sources (4,205 in July 2024; 4,239 in a DGHS 2024 newsletter; 4,263 on a later DGHS page; 1,290 government-run centres in March 2026), likely because of timing, licensing and classification. The 5,685-facility preprint uses a broader facility concept. Collection donations, component issues, stock and transfusions are different units. FY2025–26 collection through January is partial. NHM approval figures combine blood services with disorders including thalassemia.\n\n**Snapshot, not live data:** sources were reviewed through 8 August 2026. Links and operational portal values can change."}
+  ]
+}

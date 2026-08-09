@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "model_type": "Ridge regression",
+  "evidence_mode": "SYNTHETIC",
+  "warning": "Workflow proof only. Not validated on real clinical operations data.",
+  "generated_at": "2026-08-08T05:57:28.434809+00:00",
+  "model_fingerprint": "3d6cde92ec46b4a12dffef32ee8cc835cfe0339dc587c5e098eea70145a6073f",
+  "training_rows": 4512,
+  "test_rows": 1080,
+  "mae": 1.3452,
+  "rmse": 1.6814,
+  "baseline_mae": 2.0122,
+  "baseline_rmse": 2.5294,
+  "mae_improvement_percent": 33.15,
+  "sample_predictions": [
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 195,
+      "actual": 38.71,
+      "predicted": 37.42
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 196,
+      "actual": 42.37,
+      "predicted": 39.83
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 197,
+      "actual": 45.29,
+      "predicted": 42.33
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 198,
+      "actual": 43.83,
+      "predicted": 43.33
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 199,
+      "actual": 39.32,
+      "predicted": 41.26
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 200,
+      "actual": 39.05,
+      "predicted": 37.78
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 201,
+      "actual": 35.6,
+      "predicted": 37.62
+    },
+    {
+      "facility_id": "fac_jh_01",
+      "district": "Ranchi",
+      "day": 202,
+      "actual": 36.37,
+      "predicted": 36.78
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+id,district,baseline_demand,capacity,confidence
+fac_jh_01,Ranchi,28,58,0.94
+fac_jh_02,Bokaro,19,44,0.86
+fac_jh_03,Dhanbad,25,51,0.88
+fac_jh_04,East Singhbhum,27,55,0.91
+fac_jh_05,West Singhbhum,13,28,0.76
+fac_jh_06,Seraikela-Kharsawan,15,31,0.78
+fac_jh_07,Hazaribagh,18,39,0.85
+fac_jh_08,Ramgarh,16,33,0.82
+fac_jh_09,Giridih,17,35,0.80
+fac_jh_10,Koderma,10,22,0.74
+fac_jh_11,Deoghar,19,38,0.83
+fac_jh_12,Dumka,14,30,0.79
+fac_jh_13,Jamtara,9,20,0.72
+fac_jh_14,Godda,11,24,0.73
+fac_jh_15,Pakur,10,21,0.42
+fac_jh_16,Sahibganj,12,27,0.75
+fac_jh_17,Palamu,16,34,0.81
+fac_jh_18,Garhwa,11,25,0.70
+fac_jh_19,Latehar,9,21,0.69
+fac_jh_20,Chatra,10,23,0.71
+fac_jh_21,Lohardaga,8,19,0.74
+fac_jh_22,Gumla,12,26,0.77
+fac_jh_23,Khunti,11,24,0.80
+fac_jh_24,Simdega,9,22,0.73

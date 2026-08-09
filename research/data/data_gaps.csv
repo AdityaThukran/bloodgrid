@@ -1,0 +1,7 @@
+question,public_national_answer,status,why_it_matters
+What share of current blood is collected by NGOs charities private and government centres?,Not published by ownership for current years,Missing,Centre counts cannot be used as collection shares
+What share of funding comes from government hospitals NGOs CSR processing charges and patients?,Not published as a consolidated national flow,Missing,Financial sustainability cannot be diagnosed as a percentage
+How many valid requests go unfilled or arrive late?,Not maintained centrally,Missing,National collection can coexist with bedside shortage
+How much blood or each component expires or is discarded nationally?,Captured in monthly schema but no complete national public series found,Partial,Wastage and redistribution value cannot be sized
+How complete and timely is each centre's eRaktKosh reporting?,Counts of reporting centres are published for some periods; centre-level completeness SLA is not,Partial,The dashboard is not a census or guaranteed real-time truth
+How many deaths result from delayed or unavailable blood?,Not maintained centrally,Missing,The ultimate outcome is invisible

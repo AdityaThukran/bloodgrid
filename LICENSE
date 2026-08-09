@@ -1,0 +1,38 @@
+# PolyForm Noncommercial License 1.0.0
+
+Copyright (c) 2026 BloodGrid Contributors (Hackathon Project)
+
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+## 1. Core Grant
+
+Subject to the terms of this license, the licensor grants you a non-exclusive, worldwide, royalty-free license to use, copy, modify, display, distribute, and run this software **ONLY for Noncommercial Purposes**.
+
+## 2. Noncommercial Purpose
+
+**Noncommercial Purpose** means any purpose that is not intended for or directed toward commercial advantage or monetary compensation. 
+
+Examples of **permitted Noncommercial Purposes** include:
+- Hackathon demonstration, evaluation, judging, and presentation
+- Personal learning, experimentation, academic work, and research
+- Open non-profit prototype exploration and public non-commercial review
+
+Examples of **prohibited Commercial Uses** (without a separate commercial license) include:
+- Selling, renting, licensing, or sublicensing the software or services derived from it
+- Integrating the software into paid products, enterprise services, or commercial SaaS offerings
+- Using the software to provide commercial operations, paid consulting, or fee-based clinical services
+
+## 3. Notices
+
+You must retain this license notice and copyright notice in all copies or substantial portions of the software.
+
+## 4. No Patent License
+
+This license does not grant any patent license.
+
+## 5. Disclaimer of Warranty & Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+> **Hackathon & Simulation Disclaimer**: BloodGrid is a decision-support prototype built strictly for hackathon demonstration and educational evaluation. It is simulation-only and does not process patient data or issue clinical authorizations.
