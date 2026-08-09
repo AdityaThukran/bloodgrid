@@ -99,3 +99,11 @@ The sidebar drop icon is the locally bundled [Icons8 Matisse blood-drop asset](h
 
 This hackathon project is licensed under the [PolyForm Noncommercial License 1.0.0](file:///c:/Users/thukr/OneDrive/Desktop/bloodgrid-master/LICENSE). It is granted strictly for non-commercial purposes, hackathon evaluation, academic research, and non-profit prototype exploration.
 
+## Authors & Project Owners
+
+BloodGrid is created and owned by:
+- **Aditya Yadav**
+- **Kashish Singh**
+- **Rudra**
+
+

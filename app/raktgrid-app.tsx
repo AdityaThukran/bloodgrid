@@ -326,7 +326,7 @@ function Sidebar({ view, navigate, collapsed, onCollapse }: { view: View; naviga
     <div className="brand"><button className="brand-mark" onClick={onCollapse} aria-label={collapsed ? "Expand navigation" : "Open command centre"}><img src="/bloodgrid-icon.png" alt="" /></button><div><strong>BloodGrid</strong><small>Regional operations</small></div><button className="brand-toggle" onClick={onCollapse} aria-label="Collapse navigation">‹</button></div>
     <nav>{navigation.map(group => <div className="nav-group" key={group.label}><p>{group.label}</p>{group.items.map(item => { const Icon = item.icon; return <button key={item.id} className={view === item.id ? "active" : ""} onClick={() => navigate(item.id)} title={item.label} aria-label={item.label}><i><Icon aria-hidden="true"/></i><span>{item.label}</span></button>; })}</div>)}</nav>
     <div className="rail-footer">
-      <div className="health-mini"><span className="health-dot"/><div><b>Offline-ready</b><small>5/5 assets verified</small></div></div>
+      <div className="health-mini"><span className="health-dot"/><div><b>Owners</b><small>Aditya, Kashish & Rudra</small></div></div>
       <button onClick={() => navigate("settings")}><i><Settings2 aria-hidden="true"/></i><span>Settings</span></button>
     </div>
   </aside>;
